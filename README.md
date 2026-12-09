@@ -80,18 +80,6 @@ Two things made the bot "freeze":
 
 For the best results, keep the game window visible anyway.
 
-## Python / Playwright version
-
-[`slither_bot.py`](slither_bot.py) is the first, simpler version. It's a heading-scoring bot that drives a browser with Playwright:
-
-```
-pip install playwright
-python -m playwright install chromium
-python slither_bot.py --nick MyBot
-```
-
-The console bot is far more advanced. The Python one is kept for reference.
-
 ## Caveats
 
 - The bot depends on slither.io client globals: `slither`, `slithers`, `foods`, `xm`/`ym`, `setAcceleration`, `oef`. A site update can rename them.
